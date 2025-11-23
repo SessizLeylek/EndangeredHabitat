@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SourceFileCollection xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Profile>Reach</Profile>
+  <Platform>DesktopGL</Platform>
+  <Config />
+  <SourceFiles>
+    <File>D:/Visual Studio Projects/UnstableIsland/UnstableIsland/Content/font.spritefont</File>
+    <File>D:/Visual Studio Projects/UnstableIsland/UnstableIsland/Content/Sounds/ambiance.ogg</File>
+    <File>D:/Visual Studio Projects/UnstableIsland/UnstableIsland/Content/Sounds/bear.ogg</File>
+    <File>D:/Visual Studio Projects/UnstableIsland/UnstableIsland/Content/Sounds/bite_animal.ogg</File>
+    <File>D:/Visual Studio Projects/UnstableIsland/UnstableIsland/Content/Sounds/bite_lettuce.ogg</File>
+    <File>D:/Visual Studio Projects/UnstableIsland/UnstableIsland/Content/Sounds/fox.ogg</File>
+    <File>D:/Visual Studio Projects/UnstableIsland/UnstableIsland/Content/Sounds/rabbit.ogg</File>
+    <File>D:/Visual Studio Projects/UnstableIsland/UnstableIsland/Content/Sounds/rock_hit.ogg</File>
+    <File>D:/Visual Studio Projects/UnstableIsland/UnstableIsland/Content/Sounds/step.ogg</File>
+    <File>D:/Visual Studio Projects/UnstableIsland/UnstableIsland/Content/Sounds/throw.ogg</File>
+    <File>D:/Visual Studio Projects/UnstableIsland/UnstableIsland/Content/Sprites/bear.png</File>
+    <File>D:/Visual Studio Projects/UnstableIsland/UnstableIsland/Content/Sprites/deadBear.png</File>
+    <File>D:/Visual Studio Projects/UnstableIsland/UnstableIsland/Content/Sprites/deadFox.png</File>
+    <File>D:/Visual Studio Projects/UnstableIsland/UnstableIsland/Content/Sprites/deadRabbit.png</File>
+    <File>D:/Visual Studio Projects/UnstableIsland/UnstableIsland/Content/Sprites/effect_blood.png</File>
+    <File>D:/Visual Studio Projects/UnstableIsland/UnstableIsland/Content/Sprites/effect_lettuce.png</File>
+    <File>D:/Visual Studio Projects/UnstableIsland/UnstableIsland/Content/Sprites/effect_mating.png</File>
+    <File>D:/Visual Studio Projects/UnstableIsland/UnstableIsland/Content/Sprites/effect_shockwave.png</File>
+    <File>D:/Visual Studio Projects/UnstableIsland/UnstableIsland/Content/Sprites/fox.png</File>
+    <File>D:/Visual Studio Projects/UnstableIsland/UnstableIsland/Content/Sprites/gameTitle.png</File>
+    <File>D:/Visual Studio Projects/UnstableIsland/UnstableIsland/Content/Sprites/grass.png</File>
+    <File>D:/Visual Studio Projects/UnstableIsland/UnstableIsland/Content/Sprites/lettuce.png</File>
+    <File>D:/Visual Studio Projects/UnstableIsland/UnstableIsland/Content/Sprites/lettuceSeedling.png</File>
+    <File>D:/Visual Studio Projects/UnstableIsland/UnstableIsland/Content/Sprites/minimap_bg.png</File>
+    <File>D:/Visual Studio Projects/UnstableIsland/UnstableIsland/Content/Sprites/minimap_marker.png</File>
+    <File>D:/Visual Studio Projects/UnstableIsland/UnstableIsland/Content/Sprites/player.png</File>
+    <File>D:/Visual Studio Projects/UnstableIsland/UnstableIsland/Content/Sprites/rabbit.png</File>
+    <File>D:/Visual Studio Projects/UnstableIsland/UnstableIsland/Content/Sprites/rock.png</File>
+  </SourceFiles>
+  <DestFiles>
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+  </DestFiles>
+</SourceFileCollection>

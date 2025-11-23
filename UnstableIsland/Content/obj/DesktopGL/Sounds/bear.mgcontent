@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PipelineBuildEvent xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <SourceFile>D:/Visual Studio Projects/UnstableIsland/UnstableIsland/Content/Sounds/bear.ogg</SourceFile>
+  <SourceTime>2023-04-09T15:59:26.2365771+03:00</SourceTime>
+  <DestFile>D:/Visual Studio Projects/UnstableIsland/UnstableIsland/Content/bin/DesktopGL/Sounds/bear.xnb</DestFile>
+  <DestTime>2023-04-09T18:25:03.3287387+03:00</DestTime>
+  <Importer>OggImporter</Importer>
+  <ImporterTime>2022-07-26T14:44:56+03:00</ImporterTime>
+  <Processor>SoundEffectProcessor</Processor>
+  <ProcessorTime>2022-07-26T14:44:56+03:00</ProcessorTime>
+  <Parameters>
+    <Key>Quality</Key>
+    <Value>Best</Value>
+  </Parameters>
+  <Dependencies />
+  <BuildAsset />
+  <BuildOutput />
+</PipelineBuildEvent>

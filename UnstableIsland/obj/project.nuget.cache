@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "uQyfEOm/981Z1PvBgzt2YEiYV4jlpAP2Ol04CBNq7d6uDz3JOv2UaGbmapLSk0KzB5PuMpeH7RnNA8iLtIL0pQ==",
+  "success": true,
+  "projectFilePath": "D:\\Visual Studio Projects\\UnstableIsland\\UnstableIsland\\Endangered Habitat.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\kursa\\.nuget\\packages\\monogame.content.builder.task\\3.8.1.303\\monogame.content.builder.task.3.8.1.303.nupkg.sha512",
+    "C:\\Users\\kursa\\.nuget\\packages\\monogame.framework.desktopgl\\3.8.1.303\\monogame.framework.desktopgl.3.8.1.303.nupkg.sha512"
+  ],
+  "logs": []
+}
